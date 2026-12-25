@@ -2,9 +2,8 @@
 
 A tiny Python script that organizes a folder into clean category folders by file extension.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![No dependencies](https://img.shields.io/badge/dependencies-none-6B7280?style=flat-square)
-![License](https://img.shields.io/badge/license-MIT-6B7280?style=flat-square)
+![Python](https://img.shields.io/badge/Python-202020?style=flat-square&logo=python&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-202020?style=flat-square)
 
 ## How it works
 
